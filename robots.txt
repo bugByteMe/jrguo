@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://bugbyteme.github.io/jrguo/sitemap.xml
