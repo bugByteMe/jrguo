@@ -1,0 +1,260 @@
+---
+layout: none
+title: Jiarui Guo
+permalink: /
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ page.title }} · Zhejiang University</title>
+    <meta name="description" content="{{ site.description }}" />
+    <link rel="canonical" href="{{ '/' | absolute_url }}" />
+    <style>
+      :root {
+        --ink: #172e31;
+        --teal: #006c64;
+        --muted: #506568;
+        --rule: #d8e3df;
+      }
+      body {
+        margin: 0;
+        background: linear-gradient(#f4f9f7, white 310px);
+        color: var(--ink);
+        font:
+          16px/1.6 "Avenir Next",
+          "Segoe UI",
+          sans-serif;
+      }
+      main {
+        max-width: 860px;
+        margin: auto;
+        padding: 64px 6vw;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: Georgia, serif;
+        font-weight: normal;
+        line-height: 1.16;
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(38px, 6vw, 58px);
+        letter-spacing: -0.045em;
+      }
+      h2 {
+        font-size: 29px;
+        letter-spacing: -0.025em;
+        border-bottom: 1px solid var(--rule);
+        padding-bottom: 12px;
+        margin: 40px 0 20px;
+      }
+      h3 {
+        font-size: 22px;
+      }
+      a {
+        color: var(--teal);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        text-decoration-color: #98c4bd;
+      }
+      a:hover,
+      a:focus-visible {
+        text-decoration-color: currentColor;
+      }
+      header {
+        display: grid;
+        grid-template-columns: 1fr 210px;
+        column-gap: 46px;
+        align-items: center;
+      }
+      img {
+        grid-area: 1/2/3/3;
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+      }
+      p {
+        margin: 12px 0;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 18px;
+        font-size: 15px;
+        font-weight: 600;
+      }
+      .available {
+        color: var(--teal);
+        font-weight: 600;
+        font-size: 15px;
+      }
+      .available:before {
+        content: "";
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #22835c;
+        margin-right: 9px;
+      }
+      article {
+        display: grid;
+        grid-template-columns: 38% minmax(0, 1fr);
+        gap: 26px;
+        align-items: center;
+        padding: 6px 0;
+      }
+      article + article {
+        margin-top: 18px;
+      }
+      article p {
+        font-size: 15px;
+        margin: 7px 0;
+        color: var(--muted);
+      }
+      video {
+        aspect-ratio: 16/9;
+        display: block;
+        width: 100%;
+        border-radius: 5px;
+      }
+      small {
+        font:
+          600 12px "Avenir Next",
+          sans-serif;
+        color: var(--teal);
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+        display: block;
+        margin-top: 6px;
+      }
+      .repo {
+        font-weight: 600;
+        font-size: 16px;
+        display: inline-block;
+        margin-top: 17px;
+      }
+      .details {
+        display: grid;
+        grid-template-columns: 1.6fr 1fr;
+        gap: 40px;
+        font-size: 15px;
+      }
+      ul {
+        padding-left: 19px;
+      }
+      li {
+        margin: 7px 0;
+      }
+      li::marker {
+        color: var(--teal);
+      }
+      @media (max-width: 730px) {
+        main {
+          padding: 32px 6vw;
+        }
+        header {
+          grid-template-columns: 1fr 24vw;
+          gap: 5px 10px;
+        }
+        img {
+          grid-area: 1/2;
+        }
+        .bio {
+          grid-column: 1/-1;
+        }
+        .details {
+          display: block;
+        }
+        article {
+          grid-template-columns: 1fr;
+          gap: 14px;
+        }
+      }
+      @media (max-width: 520px) {
+        .links {
+          font-size: 14px;
+          gap: 4px 12px;
+        }
+        h2 {
+          margin-top: 30px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>{{ page.title }}</h1>
+          <p class="available">Open to internships</p>
+        </div>
+        <img src="photo.png" width="701" height="708" alt="Jiarui Guo" />
+        <div class="bio">
+          <p>
+            I’m a PhD student in the State Key Lab of CAD&amp;CG at Zhejiang University’s College of Computer Science and Technology. My advisors are
+            <a href="https://xzhou.me/">Xiaowei Zhou</a> and <a href="https://pengsida.net/">Sida Peng</a>.
+          </p>
+          <p>
+            I study <strong>embodied intelligence</strong>. My goal is to build agents that help people with everyday tasks in the physical world. I
+            currently focus on how agents navigate their surroundings and manipulate objects.
+          </p>
+          <div class="links">
+            <a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a>
+            <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub ↗</a>
+          </div>
+        </div>
+      </header>
+      <section>
+        <h2>Selected research</h2>
+        <article>
+          <video src="assets/video/SuperNav.mp4" aria-label="SuperNav navigation demo" muted autoplay loop playsinline controls></video>
+          <div>
+            <h3>SuperNav: An Agentic Navigation System for Any Task in Any Scene</h3>
+            <small>ICLR 2027 · Accepted</small>
+            <p>
+              A general navigation system that helps agents interpret instructions, plan routes, and adapt as they explore unfamiliar environments.
+            </p>
+            <div class="links">
+              <a href="https://zju3dv.github.io/SuperNav/">Project</a><a href="https://arxiv.org/abs/2610.12126">Paper</a
+              ><a href="https://github.com/zju3dv/SuperNav/tree/main/SuperNav_v1">Code</a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <video src="assets/video/SuperNav-1.5.mp4" aria-label="SuperNav-1.5 navigation demo" muted autoplay loop playsinline controls></video>
+          <div>
+            <h3>SuperNav-1.5: Structured Spatial Memory for Agentic Navigation Systems</h3>
+            <p>Structured spatial memory connects a map of distinct areas with observations the agent can recall as it moves between them.</p>
+            <div class="links">
+              <a href="https://zju3dv.github.io/SuperNav-1.5/">Project</a><a href="https://arxiv.org/abs/2611.29912">Paper</a
+              ><a href="https://github.com/zju3dv/SuperNav/tree/main/SuperNav_v1_5">Code</a>
+            </div>
+          </div>
+        </article>
+        <a class="repo" href="https://github.com/zju3dv/SuperNav">Explore both projects on GitHub · zju3dv/SuperNav ↗</a>
+      </section>
+      <div class="details">
+        <section>
+          <h2>Honors &amp; awards</h2>
+          <ul>
+            <li>Government Scholarship of Zhejiang Province</li>
+            <li>Outstanding Graduate of Zhejiang Province</li>
+            <li>ASC Student Supercomputer Challenge<br />Second Prize, 2024 and 2025</li>
+            <li>ISC Student Cluster Competition<br />5th place, 2024 and 2025</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Education</h2>
+          <strong>Zhejiang University</strong><br />Bachelor’s in Computer Science<br />2022–2026
+          <h2>Test scores</h2>
+          TOEFL 107 &nbsp; · &nbsp; GRE 333
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
